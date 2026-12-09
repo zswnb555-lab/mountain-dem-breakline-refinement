@@ -11,6 +11,8 @@ Use Python 3.11 or newer. Install the package from this directory.
 
 The demo builds an analytical slope with four overlapping cross-profiles. It evaluates both signed directions and reports the direct joint solution, cyclic projection, weighted blending and sequential addition at every insertion. Check the displacement error, flank drift, fallback flag and shared-cell count. The demo illustrates the algorithm. The paper's trial counts and timing results come from the archived study windows.
 
+On this example, successive profiles share 34 cells and request 2 m of travel per profile in each signed direction. The direct joint and cyclic solvers pass at all three insertion steps in both directions without fallback. Runtime values depend on the machine. The example runs on a CPU and requires no external data.
+
 ## Apply the method
 
     python -m dem_breaklines refine window.npz refined.npz --choice aligned
