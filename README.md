@@ -46,3 +46,6 @@ Provide 2–5 ordered profiles in group.json. Each profile gives position and no
 
 The numerical code is extracted from the manuscript workflow. Archive-specific acquisition and paths have been removed. Paper-scale replication requires the original aligned DEMs, optical data, case rosters and independent reference elevations. The repository provides the code and the analytical example. Access to the restricted field inputs follows the data holders' terms. The manuscript cites the public inputs and the third-party JSPSR model.
 
+## License
+
+The algorithm source code and accompanying synthetic example are distributed under the [MIT License](LICENSE). Third-party software and datasets are subject to their own terms.
