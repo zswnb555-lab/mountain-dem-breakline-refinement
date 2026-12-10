@@ -34,7 +34,7 @@ Use RGB with the aligned image arm, or supply the precomputed 0.5 m-derived dire
 
     python -m dem_breaklines replay window.npz group.json
 
-Provide 2–5 ordered profiles in group.json. Each profile gives position and normal as [row, column], plus the signed slope jump as jump. The normal is a unit vector. The forward array contains one signed direction per profile, with entries +1 or -1. The program derives feasible travel from the two source DEMs, uses the same feasible steps for all writers, and evaluates both physical directions. For a comparison with paper-scale sample counts, replay the groups from the study manifest on the original aligned inputs and aggregate by window.
+Provide 2–5 ordered profiles in group.json. Each profile gives position and normal as [row, column], plus the signed slope jump as jump. The normal is a unit vector. The forward array contains one signed direction per profile, with entries +1 or -1. The program derives feasible travel from the two source DEMs, uses the same feasible steps for all writers, and evaluates both physical directions. See the [reproduction guide](reproduction/README.md) for the fixed group roster, French window manifest, archived score records and the command to regenerate Tables 4 and 5.
 
 ## Repository map
 
@@ -44,7 +44,7 @@ Provide 2–5 ordered profiles in group.json. Each profile gives position and no
 - dem_breaklines/controlled.py reproduces the matched pair and connected-profile comparisons for supplied groups.
 - dem_breaklines/evaluation.py contains independent-reference profile scoring and the classical guided-filter baseline.
 
-The numerical code is extracted from the manuscript workflow. Archive-specific acquisition and paths have been removed. Paper-scale replication requires the original aligned DEMs, optical data, case rosters and independent reference elevations. The repository provides the code and the analytical example. Access to the restricted field inputs follows the data holders' terms. The manuscript cites the public inputs and the third-party JSPSR model.
+The numerical code is extracted from the manuscript workflow. Archive-specific acquisition and paths have been removed. Paper-scale replication requires the original aligned DEMs, optical data, case rosters and independent reference elevations. The repository provides the code, the analytical example and the records used to tabulate the French benchmarks. Access to the restricted field inputs follows the data holders' terms. The manuscript cites the public inputs and the third-party JSPSR model.
 
 ## License
 
