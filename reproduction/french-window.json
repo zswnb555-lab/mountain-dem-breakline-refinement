@@ -1,0 +1,306 @@
+{
+  "tile": "fresh1-893000-6468000",
+  "bounds": [
+    893000,
+    6468000,
+    894000,
+    6469000
+  ],
+  "epsg": 2154,
+  "group": 0,
+  "profiles": [
+    {
+      "kind": "slope_break",
+      "position": [
+        13.0,
+        29.0
+      ],
+      "normal": [
+        -0.9697949290275574,
+        0.24392174184322357
+      ],
+      "jump": 0.3598682113010039,
+      "power": 0.3561790990811229,
+      "agree": true,
+      "source": "glo",
+      "rank": 2.416685315545836,
+      "line_id": 218,
+      "along_m": 130.9056821164579,
+      "path_m": 380.22291939731986,
+      "bridge": 0.962406015037594
+    },
+    {
+      "kind": "slope_break",
+      "position": [
+        11.996395945549011,
+        25.084823720157146
+      ],
+      "normal": [
+        -0.9963959455490112,
+        -0.08482372015714645
+      ],
+      "jump": 0.3391623758681215,
+      "power": 0.3189400328161985,
+      "agree": true,
+      "source": "glo",
+      "rank": 2.343283517890103,
+      "line_id": 218,
+      "along_m": 98.57159394493485,
+      "path_m": 380.22291939731986,
+      "bridge": 0.962406015037594
+    }
+  ],
+  "travel_m": [
+    2.0,
+    0.5
+  ],
+  "directions": [
+    -1,
+    -1
+  ],
+  "sources": {
+    "ortho": {
+      "filename": "fresh1-893000-6468000-ortho-05m.jpg",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS&STYLES=&CRS=EPSG%3A2154&BBOX=893000%2C6468000%2C894000%2C6469000&WIDTH=2000&HEIGHT=2000&FORMAT=image%2Fjpeg",
+      "sha256": "d19855373cede56a707ef2fe3b2ab5f5620e86d9bfda0e3f4a32620357b35821"
+    },
+    "lidar": {
+      "filename": "fresh1-893000-6468000-lidar-dtm-1m.tif",
+      "url": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93&STYLES=&CRS=EPSG%3A2154&BBOX=893000%2C6468000%2C894000%2C6469000&WIDTH=1000&HEIGHT=1000&FORMAT=image%2Fgeotiff",
+      "sha256": "fa48c94b8c85587d498cd1e50e60785becb4351149b09bba50f2ed7108b3a6d2"
+    },
+    "glo": {
+      "filename": "glo30-native.tif",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E005_00_DEM/Copernicus_DSM_COG_10_N45_00_E005_00_DEM.tif",
+      "sha256": "4eeb2dca54ba63c0e0e25407df5d1f128dbcaa5cb315bae63b00d78921061dcf"
+    },
+    "fab": {
+      "filename": "N45E005_FABDEM_V1-2.tif",
+      "url": "https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn",
+      "sha256": "482f02e73460b0540f4d62031e35d798f59ca244bf64673778a13bc50326de51"
+    },
+    "egm2008": {
+      "filename": "egm2008-nga-full.tif",
+      "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+      "sha256": "4191d471eefebf24091b56dbc604353cb3b8cf8cc70e448bb9ae56a272bef17a"
+    },
+    "raf20": {
+      "filename": "fr_ign_RAF20.tif",
+      "url": "https://cdn.proj.org/fr_ign_RAF20.tif",
+      "sha256": "dc0cc2a38f0ea1029fe72cca3b5b7ed6dfe7e1db2a8d8482b7326ce3d6f25605"
+    },
+    "worldcover": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E003_Map.tif"
+    }
+  },
+  "expected": {
+    "window": "fresh1-893000-6468000",
+    "group": 0,
+    "common_cells": 15625,
+    "shared_cells": 28,
+    "joint_changed_cells": 110,
+    "joint_checks": [
+      {
+        "position_m": -2.000005258321653,
+        "peak_m": 0.264251708984375,
+        "flank_change_m": 1.8959667406522225e-05,
+        "side_positions_m": [
+          -2.237927454944715,
+          -2.000005258321653,
+          -2.3753512042220337
+        ],
+        "displacement_m": -2.000005258321653,
+        "mean_drift_m": 1.2894751320422535e-06,
+        "requested_m": -2.0
+      },
+      {
+        "position_m": -0.5000211037465281,
+        "peak_m": 0.264251708984375,
+        "flank_change_m": 1.3285816584553481e-05,
+        "side_positions_m": [
+          -0.18448854602680997,
+          -0.5000211037465281,
+          -0.12357759461432849
+        ],
+        "displacement_m": -0.5000211037465281,
+        "mean_drift_m": 1.6721960616438355e-06,
+        "requested_m": -0.5
+      }
+    ],
+    "scores": {
+      "base": {
+        "elevation_mae_m": 2.898658514022827,
+        "profiles": {
+          "fresh1-893000-6468000:slope_break:1": {
+            "position_m": 14.767462637993026,
+            "through20_m": 4.411945872862702,
+            "left20_m": 2.955272031952802,
+            "right20_m": 1.030070133841889
+          },
+          "fresh1-893000-6468000:slope_break:2": {
+            "position_m": 7.494324856367731,
+            "through20_m": 0.13270595435068344,
+            "left20_m": 0.9673651436855835,
+            "right20_m": 2.420678976232125
+          },
+          "fresh1-893000-6468000:slope_break:3": {
+            "position_m": 11.443052151876593,
+            "through20_m": 0.7810723203540988,
+            "left20_m": 1.9712766692495052,
+            "right20_m": 1.258997155684824
+          },
+          "fresh1-893000-6468000:slope_break:4": {
+            "position_m": 16.371945417600003,
+            "through20_m": 1.4858816668495365,
+            "left20_m": 1.631801529330403,
+            "right20_m": 0.9431868693913543
+          },
+          "fresh1-893000-6468000:slope_break:5": {
+            "position_m": 32.0,
+            "through20_m": 0.859710693359375,
+            "left20_m": 2.01458740234375,
+            "right20_m": 0.196929931640625
+          },
+          "fresh1-893000-6468000:slope_break:6": {
+            "position_m": 32.0,
+            "through20_m": 0.13330333435294506,
+            "left20_m": 0.2337745643210951,
+            "right20_m": 1.9385831049470994
+          }
+        }
+      },
+      "single": {
+        "elevation_mae_m": 2.898658514022827,
+        "profiles": {
+          "fresh1-893000-6468000:slope_break:1": {
+            "position_m": 14.767462637993026,
+            "through20_m": 4.411945872862702,
+            "left20_m": 2.955272031952802,
+            "right20_m": 1.030070133841889
+          },
+          "fresh1-893000-6468000:slope_break:2": {
+            "position_m": 7.494324856367731,
+            "through20_m": 0.13270595435068344,
+            "left20_m": 0.9673651436855835,
+            "right20_m": 2.420678976232125
+          },
+          "fresh1-893000-6468000:slope_break:3": {
+            "position_m": 11.443052151876593,
+            "through20_m": 0.7810723203540988,
+            "left20_m": 1.9712766692495052,
+            "right20_m": 1.258997155684824
+          },
+          "fresh1-893000-6468000:slope_break:4": {
+            "position_m": 16.371945417600003,
+            "through20_m": 1.4858816668495365,
+            "left20_m": 1.631801529330403,
+            "right20_m": 0.9431868693913543
+          },
+          "fresh1-893000-6468000:slope_break:5": {
+            "position_m": 32.0,
+            "through20_m": 0.859710693359375,
+            "left20_m": 2.01458740234375,
+            "right20_m": 0.196929931640625
+          },
+          "fresh1-893000-6468000:slope_break:6": {
+            "position_m": 32.0,
+            "through20_m": 0.13330333435294506,
+            "left20_m": 0.2337745643210951,
+            "right20_m": 1.9385831049470994
+          }
+        }
+      },
+      "blend": {
+        "elevation_mae_m": 2.8986620903015137,
+        "profiles": {
+          "fresh1-893000-6468000:slope_break:1": {
+            "position_m": 14.767462637993026,
+            "through20_m": 4.411945872862702,
+            "left20_m": 2.955272031952802,
+            "right20_m": 1.030070133841889
+          },
+          "fresh1-893000-6468000:slope_break:2": {
+            "position_m": 7.494324856367731,
+            "through20_m": 0.13270595435068344,
+            "left20_m": 0.9673651436855835,
+            "right20_m": 2.420678976232125
+          },
+          "fresh1-893000-6468000:slope_break:3": {
+            "position_m": 11.443052151876593,
+            "through20_m": 0.7810723203540988,
+            "left20_m": 1.9712766692495052,
+            "right20_m": 1.258997155684824
+          },
+          "fresh1-893000-6468000:slope_break:4": {
+            "position_m": 16.371945417600003,
+            "through20_m": 1.4858816668495365,
+            "left20_m": 1.631801529330403,
+            "right20_m": 0.9431868693913543
+          },
+          "fresh1-893000-6468000:slope_break:5": {
+            "position_m": 32.0,
+            "through20_m": 0.859710693359375,
+            "left20_m": 2.01458740234375,
+            "right20_m": 0.196929931640625
+          },
+          "fresh1-893000-6468000:slope_break:6": {
+            "position_m": 32.0,
+            "through20_m": 0.13330333435294506,
+            "left20_m": 0.2337745643210951,
+            "right20_m": 1.9385831049470994
+          }
+        }
+      },
+      "joint": {
+        "elevation_mae_m": 2.8986759185791016,
+        "profiles": {
+          "fresh1-893000-6468000:slope_break:1": {
+            "position_m": 14.767462637993026,
+            "through20_m": 4.411945872862702,
+            "left20_m": 2.955272031952802,
+            "right20_m": 1.030070133841889
+          },
+          "fresh1-893000-6468000:slope_break:2": {
+            "position_m": 7.494324856367731,
+            "through20_m": 0.13270595435068344,
+            "left20_m": 0.9673651436855835,
+            "right20_m": 2.420678976232125
+          },
+          "fresh1-893000-6468000:slope_break:3": {
+            "position_m": 11.443052151876593,
+            "through20_m": 0.7810723203540988,
+            "left20_m": 1.9712766692495052,
+            "right20_m": 1.258997155684824
+          },
+          "fresh1-893000-6468000:slope_break:4": {
+            "position_m": 16.371945417600003,
+            "through20_m": 1.4858816668495365,
+            "left20_m": 1.631801529330403,
+            "right20_m": 0.9431868693913543
+          },
+          "fresh1-893000-6468000:slope_break:5": {
+            "position_m": 32.0,
+            "through20_m": 0.859710693359375,
+            "left20_m": 2.01458740234375,
+            "right20_m": 0.196929931640625
+          },
+          "fresh1-893000-6468000:slope_break:6": {
+            "position_m": 32.0,
+            "through20_m": 0.13330333435294506,
+            "left20_m": 0.2337745643210951,
+            "right20_m": 1.9385831049470994
+          }
+        }
+      }
+    },
+    "array_sha256": {
+      "glo": "b9705013adfb9bd0c4b0210726787a098afa04281566f7c0d78b03b6dc51feaa",
+      "fab": "0bf70d207509b968cba6f4e9da7b58a23fc3c103e94063ae8fe5cb7babb04746",
+      "rgb": "ace0d806ab98ce17bd20d659fe20f72f57a1a2e660608f5df039450473d52006",
+      "land": "684ad25fdc2bbb80cbc910dd1bde6d5499ccf860ca6ee44704b77ec445271353",
+      "reference": "3cbf1ddcc838a4a40d70a3ebff6f5a86eff18b79042bb9c438bcd6dbbbbb9e46",
+      "joint": "3da96769523423fccf1cb0156cd323ec1659285a36988463dbc6c43b7e398e53"
+    }
+  },
+  "expected_worldcover_crop_sha256": "68ae1cd48313c0b258c347b414d5b9582f41cb91f077c78fb94238885fa363a6"
+}

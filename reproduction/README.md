@@ -27,3 +27,46 @@ The input arrays for raster reruns use a common north-up 8 m grid and consistent
     python -m dem_breaklines replay window.npz group.json
 
 The replay recomputes profile operators and feasible travel on the supplied raster and reports per-profile checks for both directions. An end-to-end raster rerun requires assembling the source rasters and restoring the aligned inputs and reference masks. The commands here cover tabulation from the archived score records and replay with a supplied aligned window. The original deployment orthophotography and RTK survey records remain subject to the data holders' terms. This directory contains coordinates, provenance and derived records for the French experiments. The repository's MIT license applies to the author-owned code and accompanying synthetic example. Third-party source data and model weights retain the provider terms.
+
+## End-to-end replay of one real window
+
+The replay uses one frozen pair in the first archived fresh French window,
+`fresh1-893000-6468000` group 0. It reconstructs aligned inputs and masks from
+provider rasters, writes the prescribed moves of -2.0 and -0.5 m, and extracts
+six independent LiDAR reference profiles from the rebuilt DTM. The fixture
+stores candidate geometry, provider links, source SHA-256 values and expected
+scores. Obtain the unchanged IGN JPEG and GeoTIFF extracts and the four
+elevation and correction grids listed in [french-window.json](french-window.json).
+The FABDEM download is the V1-2 tile N45E005. Use the filenames from the manifest
+or substitute your local file paths in the command.
+
+Run the alignment with a GDAL Python environment that provides NumPy and
+`osgeo.gdal`. Use `--worldcover-provider` to read the listed ESA WorldCover
+source by range request, or `--worldcover PATH` for the same native tile on disk.
+
+```text
+python reproduction/prepare_french_window.py --ortho fresh1-893000-6468000-ortho-05m.jpg --lidar fresh1-893000-6468000-lidar-dtm-1m.tif --glo glo30-native.tif --fab N45E005_FABDEM_V1-2.tif --egm2008 egm2008-nga-full.tif --raf20 fr_ign_RAF20.tif --worldcover-provider --out replay-window
+```
+
+Run the second command in the environment with this package installed
+(`python -m pip install -e .` from the repository root).
+
+```text
+python reproduction/replay_french_window.py replay-window
+```
+
+Expected output is 15,625 common cells, 28 shared cells in the pair, and 110
+changed cells in the jointly written raster. The run writes
+`preparation.json`, `replayed.npz` and `replay-scores.json`, and checks the
+reference-event scores against the fixture within 0.001 m. The example
+demonstrates raw-input alignment, frozen-action writeback and independent
+scoring. It covers one fixed pair and six reference profiles within the same
+window. The independent profiles were scored on the same grid and may fall
+outside the edited footprint. Provider licenses govern all input rasters.
+
+The [constraint-ablation trial ledger](constraint-ablation-trials.csv)
+records four variants of the constraint model across the same
+148 signed chain trials as Table 5. Each row includes target realization,
+flank drift, and whether the candidate passed the common writeback checks.
+The geometric check evaluates every trial before any fallback, including
+those that satisfy the reduced linear system.
